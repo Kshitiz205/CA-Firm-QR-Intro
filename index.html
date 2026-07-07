@@ -31,104 +31,104 @@
   /* ledger paper texture */
   .ledger{
     background-image:
-      repeating-linear-gradient(to bottom, transparent, transparent 35px, rgba(14,42,63,0.055) 35px, rgba(14,42,63,0.055) 36px);
+      repeating-linear-gradient(to bottom, transparent, transparent 30px, rgba(14,42,63,0.055) 30px, rgba(14,42,63,0.055) 31px);
     position:relative;
   }
   .ledger::before{
     content:"";
-    position:absolute; top:0; bottom:0; left:52px;
-    width:1px; background:rgba(184,137,43,0.35);
+    position:absolute; top:0; bottom:0; left:14px;
+    width:1px; background:rgba(184,137,43,0.32);
   }
 
-  .wrap{max-width:640px; margin:0 auto; padding:0 24px;}
+  .wrap{max-width:520px; margin:0 auto; padding:0 20px;}
 
   /* HERO */
   header.hero{
-    padding:56px 0 40px;
+    padding:38px 0 28px;
     text-align:center;
   }
   .crest-row{
-    display:flex; align-items:center; justify-content:center;
-    gap:22px; margin-bottom:20px;
+    display:flex; align-items:center; justify-content:center; flex-wrap:wrap;
+    gap:16px; margin-bottom:16px;
   }
   .crest-row img{
-    height:54px; width:auto; display:block;
+    height:42px; width:auto; display:block;
   }
   .crest-divider{
-    width:1px; height:34px; background:var(--rule);
+    width:1px; height:28px; background:var(--rule);
   }
   .eyebrow{
-    font-size:11px; letter-spacing:3.5px; text-transform:uppercase;
-    color:var(--gold); font-weight:600; margin-bottom:14px;
+    font-size:10.5px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--gold); font-weight:600; margin-bottom:12px;
   }
   h1.firm{
     font-family:'Fraunces',serif;
     font-weight:600;
-    font-size:clamp(30px,7vw,42px);
+    font-size:clamp(28px,9vw,38px);
     line-height:1.12;
     color:var(--ink);
   }
   .tagline{
-    margin-top:14px;
+    margin-top:12px;
     font-family:'Cormorant Garamond',serif;
     font-style:italic;
-    font-size:20px;
+    font-size:18px;
     color:var(--ink-2);
     letter-spacing:0.3px;
   }
   .rule{
-    width:72px; height:2px; background:var(--gold-soft); margin:26px auto 0;
+    width:60px; height:2px; background:var(--gold-soft); margin:20px auto 0;
   }
 
   /* PROFILE CARD */
   section.profile{
-    padding:38px 0 30px;
+    padding:24px 0 22px;
   }
   .card{
     background:var(--white);
     border:1px solid var(--rule);
-    border-radius:4px;
-    padding:30px 26px;
+    border-radius:6px;
+    padding:22px 18px;
     box-shadow:0 1px 0 rgba(14,42,63,0.04);
   }
   .role-tag{
     display:inline-block;
-    font-size:10.5px; letter-spacing:2px; text-transform:uppercase;
+    font-size:10px; letter-spacing:2px; text-transform:uppercase;
     color:var(--green); border:1px solid var(--green);
-    padding:4px 10px; border-radius:2px; margin-bottom:14px;
+    padding:4px 9px; border-radius:2px; margin-bottom:12px;
   }
   h2.name{
     font-family:'Fraunces',serif;
     font-weight:600;
-    font-size:25px;
+    font-size:22px;
     color:var(--ink);
   }
   .qual{
-    font-size:14px; color:var(--ink-2); margin-top:4px; letter-spacing:0.2px;
+    font-size:13.5px; color:var(--ink-2); margin-top:4px; letter-spacing:0.2px;
   }
-  .divider{height:1px; background:var(--rule); margin:20px 0;}
+  .divider{height:1px; background:var(--rule); margin:16px 0;}
 
   .contact-line{
-    display:flex; gap:14px; align-items:flex-start;
-    padding:9px 0;
+    display:flex; flex-direction:column; gap:2px;
+    padding:8px 0;
     font-size:14.5px;
     color:var(--ink);
   }
   .contact-line .lbl{
-    min-width:66px; font-size:10.5px; letter-spacing:1.5px; text-transform:uppercase;
-    color:var(--gold); font-weight:600; padding-top:2px;
+    font-size:10px; letter-spacing:1.5px; text-transform:uppercase;
+    color:var(--gold); font-weight:600;
   }
   .contact-line a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rule);}
   .contact-line a:hover{border-bottom-color:var(--gold);}
 
   /* ACTIONS */
   .actions{
-    display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:24px;
+    display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px;
   }
   .btn{
     display:flex; align-items:center; justify-content:center; gap:8px;
-    padding:13px 10px; font-size:13.5px; font-weight:600; letter-spacing:0.3px;
-    text-decoration:none; border-radius:3px; text-align:center;
+    padding:14px 8px; font-size:13px; font-weight:600; letter-spacing:0.2px;
+    text-decoration:none; border-radius:5px; text-align:center;
     transition:opacity .15s ease;
   }
   .btn:active{opacity:0.75;}
@@ -136,11 +136,11 @@
   .btn-secondary{background:transparent; color:var(--ink); border:1px solid var(--ink);}
 
   /* SERVICES */
-  section.services{padding:44px 0 20px;}
-  .section-head{text-align:center; margin-bottom:28px;}
-  .section-head .eyebrow{margin-bottom:10px;}
+  section.services{padding:30px 0 12px;}
+  .section-head{text-align:center; margin-bottom:20px;}
+  .section-head .eyebrow{margin-bottom:8px;}
   .section-head h3{
-    font-family:'Fraunces',serif; font-weight:600; font-size:24px;
+    font-family:'Fraunces',serif; font-weight:600; font-size:21px;
   }
 
   .ledger-index{counter-reset:svc;}
@@ -149,9 +149,9 @@
   }
   details.svc summary{
     list-style:none; cursor:pointer;
-    display:flex; align-items:baseline; gap:14px;
-    padding:16px 4px;
-    font-family:'Fraunces',serif; font-size:17px; font-weight:500;
+    display:flex; align-items:baseline; gap:12px;
+    padding:14px 2px;
+    font-family:'Fraunces',serif; font-size:16px; font-weight:500;
     color:var(--ink);
   }
   details.svc summary::-webkit-details-marker{display:none;}
@@ -179,18 +179,19 @@
 
   /* FOOTER */
   footer{
-    padding:46px 0 60px; text-align:center;
+    padding:30px 0 40px; text-align:center;
   }
   .seal{
-    font-family:'Cormorant Garamond',serif; font-style:italic; font-size:16px;
+    font-family:'Cormorant Garamond',serif; font-style:italic; font-size:15px;
     color:var(--ink-2); margin-bottom:6px;
   }
   .fine{
-    font-size:11px; color:var(--rule); letter-spacing:0.5px;
+    font-size:10.5px; color:var(--rule); letter-spacing:0.5px;
   }
 
-  @media (max-width:420px){
+  @media (max-width:340px){
     .actions{grid-template-columns:1fr;}
+    .crest-row img{height:36px;}
   }
 </style>
 </head>
